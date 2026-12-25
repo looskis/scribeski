@@ -1,15 +1,18 @@
-# Scribeski
+<h1>
+  <a name="scribeski"></a>
+  <picture>
+    <source media="(max-width: 640px)" srcset="docs/brand/scribeski-compact.jpg">
+    <img src="docs/brand/scribeski.jpg" width="100%" alt="Scribeski — From visit to draft note.">
+  </picture>
+</h1>
 
-**Visit notes for social workers, written on your Mac.** Scribeski listens to a remote
-session (Zoom, Google Meet, and other call apps), transcribes it on the device, drafts the
-note with a local language model, and fills your agency's EHR form in Safari. You review
-every field before anything is final.
+**Scribeski helps social workers write visit notes.** With the client’s consent, it transcribes a call on your Mac, drafts the note with a local model and fills your agency’s EHR form in Safari. You review every field before anything is final.
 
 Nothing about a session leaves the Mac. By default nothing is recorded, either: audio lives
 in memory for seconds and is never written to disk.
 
 [**Download the latest release**](https://github.com/looskis/scribeski/releases/latest) ·
-[Security](SECURITY.md) · [Deploying for an agency](SHIPPING.md) · [Design](DESIGN.md)
+[Privacy](#privacy) · [Security](SECURITY.md) · [Deploying for an agency](SHIPPING.md) · [Design](DESIGN.md)
 
 ---
 
